@@ -7,7 +7,7 @@
 
 This project analyzes UK bank customer data to understand who the customers are, where they live, how much they hold in their accounts, and what jobs they do — providing valuable insights for customer segmentation and targeting.
 
-<img width="1422" height="867" alt="image" src="https://github.com/user-attachments/assets/dc27b661-4564-4c36-b34e-50e0514a175c" />
+<img width="1421" height="865" alt="image" src="https://github.com/user-attachments/assets/bd79063c-30b6-495d-bd14-a94f5b96c477" />
 
 ---
 
